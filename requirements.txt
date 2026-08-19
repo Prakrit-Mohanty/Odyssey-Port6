@@ -1,0 +1,21 @@
+# Ingestion + hierarchical retrieval + Chroma storage
+chromadb
+openai
+pymupdf
+langchain-text-splitters
+python-dotenv
+
+# Self-correction loop + document ingestion durability (Temporal workflows)
+temporalio
+
+# Employee profile / leave / salary store (Postgres, replaces the plan's
+# Temporal EmployeeProfileWorkflow)
+psycopg2-binary
+sqlalchemy
+
+# Auth + API + UI
+pyjwt
+fastapi
+uvicorn
+requests
+streamlit

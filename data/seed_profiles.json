@@ -1,0 +1,53 @@
+[
+  {
+    "user_id": "priya",
+    "name": "Priya Sharma",
+    "role": "employee",
+    "job_title": "GenAI Engineer",
+    "department": "Engineering",
+    "manager_id": "raj",
+    "salary": 95000,
+    "leave_used": 6,
+    "leave_history": [
+      {
+        "start_date": "2026-07-01",
+        "end_date": "2026-07-05",
+        "leave_type": "annual",
+        "status": "revoked",
+        "reason": "Requesting 5 day(s) would bring total usage to 11, exceeding the annual limit of 10.",
+        "requested_at": "2026-06-20T09:15:00"
+      }
+    ]
+  },
+  {
+    "user_id": "raj",
+    "name": "Raj Mehta",
+    "role": "manager",
+    "job_title": "Engineering Manager",
+    "department": "Engineering",
+    "manager_id": null,
+    "salary": 130000,
+    "leave_used": 3,
+    "leave_history": [
+      {
+        "start_date": "2026-03-10",
+        "end_date": "2026-03-12",
+        "leave_type": "annual",
+        "status": "approved",
+        "reason": "Within annual limit (3/12 days used).",
+        "requested_at": "2026-03-01T10:00:00"
+      }
+    ]
+  },
+  {
+    "user_id": "hr_admin",
+    "name": "Anita Rao",
+    "role": "hr_admin",
+    "job_title": "HR Administrator",
+    "department": "Human Resources",
+    "manager_id": null,
+    "salary": 85000,
+    "leave_used": 0,
+    "leave_history": []
+  }
+]
